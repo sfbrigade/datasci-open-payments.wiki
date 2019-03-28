@@ -15,7 +15,7 @@ fi
 
 Install python
 ```
-$ pyenv install 3.6.2
+$ LDFLAGS="-L/usr/local/opt/sqlite/lib -L/usr/local/opt/zlib/lib" CPPFLAGS="-I/usr/local/opt/sqlite/include -I/usr/local/opt/zlib/include" pyenv install -v 3.6.2
 ```
 
 Create a new virtual environment and activate
