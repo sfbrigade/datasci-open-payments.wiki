@@ -29,6 +29,10 @@ Install python packages
 pip install -r requirements.txt
 ```
 
+```
+brew install readline xz
+```
+
 Start jupyter notebook server
 ```
 python3 -m jupyter notebook
